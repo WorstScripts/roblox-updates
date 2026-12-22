@@ -3,5 +3,5 @@
   "arceus": { "version": 5, "url": "https://github.com/WorstScripts/roblox-updates/releases/download/executors/Arceus.apk" },
   "worst":  { "version": 77, "url": "https://github.com/WorstScripts/roblox-updates/releases/download/worst/WORST.apk" },
   "impact-tools": { "version": 90, "url": "https://github.com/WorstScripts/IMPACT-TOOLS/releases/download/tools-10.2/Impact-Tools-10.2.apk" },
-  "impact-board": { "version": 23, "url": "https://github.com/WorstScripts/IMPACT-TOOLS/releases/download/board-3.4/Impact-Board-3.4.apk" }
+  "impact-board": {"version": 24, "url": "https://github.com/WorstScripts/IMPACT-TOOLS/releases/download/board-3.5/Impact-Board-3.5.apk"}
 }
